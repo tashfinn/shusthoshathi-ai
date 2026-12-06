@@ -1,0 +1,263 @@
+CSE495 Project Guide
+IT Project Management and Entrepreneurship
+30 marks  |  Department of Computer Science and Engineering
+East West University
+Course instructor: Dr. Shamim H Ripon, Professor
+Prepare an evaluated IT project and venture plan for one real problem, preferably in Bangladesh. This guide explains the deliverables, evidence, deadlines and marking. Read it with your team before proposing a topic.
+1 The project in brief
+Required output. Submit the plan and evidence described in this guide. A working prototype is optional and earns no separate marks; diagrams or mock-ups may explain feasibility. Your planned implementation may extend beyond the semester.
+Customer discovery, business models and financial analysis support the project. CO2 is assessed in the final exam and final quiz; CO4 is assessed in the exams. Neither carries separate project marks.
+2 Teams and roles
+Form a team of 4–5 in Lecture 2. Each lead coordinates a part; all members contribute and must understand the integrated plan. In a four-member team, the Customer and Stakeholder Lead may also lead Sustainability. Record any other balanced combination in the charter.
+The team charter records roles, communication, decisions and conflict handling. Update a shared tracker weekly with task, owner, due date, status, hours, evidence link and reviewer. Use an accessible tool or shared spreadsheet. Hours alone do not establish contribution.
+3 Choosing your topic
+Choose a problem with reachable users and meaningful technical and stakeholder trade-offs. Naming a technology or listing features is not enough to establish a complex engineering problem.
+Step 1 Find a real problem
+Identify who experiences the problem, the present process and its consequences. Plan how your team will reach at least 15 interview participants or collect 50 valid survey responses. Section 5 explains the evidence requirements.
+Step 2 Apply the topic checklist
+The course approval threshold is Question 1 plus at least three of Questions 2–6. This threshold is a CSE495 rule. BAETE describes complex problems using WP1 and a selection of WP2–WP7; it does not prescribe this three-question minimum.
+Step 3 Narrow the scope
+Avoid a generic app with no identified users, an unexplained copy of an existing product, an inaccessible user group, or a purely technical build without wider impacts. Narrow an oversized idea such as digitising all hospitals to one service in one setting.
+Example themes
+Step 4 Submit the proposal by Lecture 5
+In one page, give the title, names and roles, problem and intended users, solution idea, stakeholder groups, access to respondents, and a justified answer for each claimed checklist item. Explain how WP1, WP2 and WP6 will be evidenced for the CO3 mapping. Obtain topic approval before starting the main work.
+4 How the project is mapped
+Each assessed project CO contributes to one PO. The outcome statements and marks below follow the revised CSE495 Course Outline.
+Project mapping and marks
+The table records codes selected for CSE495 assessment. No EA attribute is claimed or separately assessed in this project; this does not restrict EA mapping elsewhere in the programme.
+What the codes mean in your work
+In Part F, cite the evidence for WP1, WP2 and WP6. These code descriptions are brief teaching summaries.
+Reference: BAETE Accreditation Criteria ACC-MAN-02 Version 3.0, Section 5.2 and Tables 6.1–6.3.
+https://www.baetebangladesh.org/acc-man-02-v3-f.html
+5 What to submit and when
+One deadline for both batches. All teams submit the assessed report and final supporting files 48 hours before Lecture 24. The same frozen submission is used for presentations in Lectures 24 and 25. Section 9 gives the package and correction rules. The instructor announces the calendar dates and submission channel.
+Collect usable stakeholder evidence
+The minimum is per team: 15 interviews with distinct relevant participants, or 50 valid responses from distinct relevant survey respondents. Select one route. A respondent should be an intended user, payer, operator or other directly affected stakeholder; record the group and explain how the sample covers the important needs.
+For interviews, keep the question guide and dated, anonymised notes for every participant. For surveys, keep the questionnaire, anonymised response file, recruitment method and a summary of exclusions. Count each person once within the chosen route. Exclude duplicates and responses missing the information needed for your analysis. State the valid total and limitations; meeting the minimum does not make the sample representative.
+Use IDs such as I01 or S01. Explain the purpose, seek voluntary consent and obtain permission before recording or quoting. Remove names, contact details and identifying details from submitted evidence. Keep any consent/contact record separate with restricted access; do not publish recordings or personal data in shared links.
+Turn evidence into a judgement
+Link each important assumption to a respondent summary, dated quotation, published source or transparent calculation. Distinguish observations from estimates. For each option, explain who gains, who pays, how large the effect may be and what could change the conclusion. Test an uncertain assumption such as adoption, price or support cost.
+Collect preliminary evidence before M2 where feasible. Complete the required evidence for M3 and improve the analysis for M4 using feedback. Each review is marked separately; improving the final submission does not replace the review marks.
+6 What goes in the final report
+Name the lead and other contributors at the start of each part. Refer to appendices by ID. Present the main findings in Parts A–H; appendices hold the detailed evidence.
+Required schedule output
+Link work packages to activities and owners. Give predecessors, optimistic (a), most likely (m) and pessimistic (b) durations in one unit. Calculate PERT expected duration te = (a + 4m + b) / 6 and variance = ((b − a) / 6)². Use expected durations for the network, forward and backward passes, earliest/latest start and finish, total float, critical path and project duration. A legible table or spreadsheet appendix is acceptable; summarise the result in Part E.
+Keep the two budgets consistent
+The delivery budget estimates the one-off work to implement the proposed solution. The venture cash flow shows that spending at Year 0 and operating receipts and payments for Years 1–3. Count the initial spending once; state units, period, sources and assumptions. Identify volunteer effort separately from cash payments. Public-service plans may use funding and cost recovery rather than inventing user fees.
+The two delivery options in Part E may also be the two implementation options in Parts C and F if you compare both planning and impact implications. You do not need four different alternatives. Track the team’s semester coursework separately from the proposed implementation schedule.
+7 Marking scheme
+Marks by milestone and CO
+Marks by criterion and milestone
+Each cell is the maximum for that criterion at that milestone. R1, for example, earns up to 2 marks at M2, 2 at M4 and 1 at M5. Read this table with the rubric on the next page.
+How the evidence earns marks
+R1 and R2 assess the application of planning techniques. R3 assesses economic effects on stakeholders; a cash-flow table by itself is insufficient. R4 assesses societal and environmental effects. R5 assesses the reasoned choice between options and whether that choice is carried into the plan.
+The same report section may support several criteria, but each criterion assesses a different quality. For example, Part D supports R3’s economic judgement, while Part F uses that judgement alongside social and environmental evidence for R5’s recommendation. CO2 and CO4 receive no separate project marks.
+R6, R7 and R8 assess each member individually. Evidence includes the tracker, work products, meeting records, peer feedback, observed coordination and answers during the defence.
+Rubric
+At each milestone, the instructor selects the level that best fits the evidence and awards a percentage within that band. For a two-mark cell, a score of 80% earns 1.6 marks. Missing evidence may earn zero; a band label does not guarantee its upper limit.
+Team and individual marks
+CO1 and CO3 are team marks. CO5 is marked separately for each member. The normal contribution factor is 1.00. A reduction to shared marks is considered only when verified records show substantially less contribution; the instructor reviews the evidence and meets the student before deciding.
+The instructor records the reason and supporting tasks. Peer ratings and hours are supporting evidence, not an automatic multiplier. Consider agreed workload changes and relevant circumstances. Apply the factor separately to the earned CO1 and CO3 marks; retain the independently assessed CO5 mark.
+Calculation. Individual project mark = factor × (team CO1 mark + team CO3 mark) + individual CO5 mark. If CO1 = 8, CO3 = 7, CO5 = 8 and the factor is 0.90, the result is 0.90 × 15 + 8 = 21.5 out of 30.
+Peer review and individual defence
+Within 24 hours after M2, M3 and M5, each member privately submits a self-review and a review of every teammate. Rate delivery of agreed tasks, reliability, coordination and inclusive conduct from 1 to 5: 1 rarely demonstrated, 2 inconsistently, 3 usually, 4 reliably, 5 consistently with clear supporting evidence. Add a task or incident reference for unusually high or low ratings.
+At M5, the team presents for 8 minutes, followed by 3 minutes total for individual questions. Every member should be ready for a brief question, including one about a part they did not lead. All members must understand the problem, options, key calculations and recommendation. R8 is scored individually.
+8 Rules
+9 Submission instructions
+Common final deadline. Submit the complete M4 package 48 hours before Lecture 24, whether your team presents in Lecture 24 or 25. The instructor will announce the exact date, time and upload location. One nominated member submits for the team; every member checks the package.
+Submit one clearly named team folder
+Use names such as CSE495_T07_M4_Report.pdf, CSE495_T07_M4_Report.docx, CSE495_T07_M4_Slides.pptx and CSE495_T07_M4_Calculations.xlsx. Replace T07 with your team ID. Export online working files so assessment does not depend on live links.
+Keep the report readable
+Use at most 25 pages for Parts A–H. The title page, contents page, references and evidence appendices are excluded. Use readable 11–12 point body text, clear headings and labelled figures/tables. Put essential comparisons and conclusions in the main report; use appendices for detailed records and calculations.
+Use the same submission for both presentation batches
+The report, calculation workbook and slides are frozen at the common deadline. Corrections require instructor permission and a dated change record. Feedback from the first batch must not be used to improve the second batch’s assessed files. Any opportunity to revise assessed work must be offered to all teams on the same terms.
+Peer reviews are individual and confidential. Submit them separately within 24 hours after each review/presentation; do not place them in the shared folder. The contribution-log export is included in the common final package.
+Check before uploading
+• Confirm that every required report part is present and names its contributors.
+• Reconcile WBS, schedule, resources, budget and chosen implementation option.
+• Show stakeholder economic effects under R3 and both societal and environmental effects under R4.
+• Check respondent totals, anonymisation, citations, units, formulas and sensitivity results.
+• Open every file, check readability and access, and retain the submission receipt.
+Appendix A CampusFix worked example
+Example page 1 of 2
+This shortened teaching example uses invented figures and source records. They are not findings about EWU. A real submission must replace them with genuine evidence and complete all required report parts.
+Problem and two implementation options
+Students report room faults through scattered messages, while maintenance staff lack one status record. CampusFix would register a fault, assign an owner and show its status. The pilot covers one campus; emergency response, repair procurement and payroll are outside scope. Success would mean 90% of valid reports assigned within one working day during a four-week pilot.
+Both options require role-based access, a ticket database and a status service. WP1 evidence would analyse access permissions and reliability under interrupted connectivity; WP2 concerns access, privacy and cost; WP6 concerns students, staff and management; WP7 concerns reporting, assignment and support dependencies. The full proposal must substantiate these claims.
+Evidence and a traceable cost assumption
+A suitable interview plan is 10 students, 3 maintenance staff and 2 administrators. Record dates, questions and anonymised IDs. Example assumption Q1: portal development requires 60 hours at BDT 500/hour, giving BDT 30,000. Here Q1 is a teaching assumption; a real team would attach a dated quotation or justify the hours and rate from a cited benchmark.
+Small WBS and schedule for Option A
+This shortened WBS covers preparation for the pilot; the four-week trial follows. Durations are working days. Activity C assumes two developers providing 30 hours each over four days. The course requires the plan, not this build.
+For C, te = (3 + 4×4 + 5) / 6 = 4 days. Path A–B–C–E takes 11 days; A–B–D–E takes 9. The critical path is A–B–C–E. D has ES = 5, EF = 7, LS = 7 and LF = 9, so float = 2 days. Each critical activity has variance ((b − a)/6)² = 1/9 day²; path variance is 4/9 day² under the independent-duration approximation.
+Delivery budget and control
+Option A: development 30,000 + requirements, testing and training 18,000 + setup 6,000 + contingency 6,000 = BDT 60,000. Assume the full allowance is spent at Year 0. Option B has an illustrative BDT 100,000 setup cost. Its detailed estimate would be attached in the full report.
+Risk: slow staff adoption. The Project Manager schedules training and checks a trial ticket with each role. A requested new feature goes into the change log with its cost and schedule effect; the team updates the baseline only after approval by the named project sponsor.
+CampusFix financial evidence and impact judgement
+Example page 2 of 2
+All amounts are illustrative BDT, excluding tax, financing and discounting. Assume one institution pays 60,000 annually. Option A has fixed operating costs of 24,000 plus support costs of 12,000 per campus per year. Users pay no fee. Validate willingness to pay and costs before launch.
+Cash flow for Option A
+Annual operating break-even = 24,000 / (60,000 − 12,000) = 0.5 campus, so at least one whole customer is needed. This excludes recovery of setup spending. Simple payback = 60,000 / 24,000 = 2.5 years if net cash arrives evenly; the annual table shows recovery by the end of Year 3. If the fee falls 20% to 48,000, annual net cash falls to 12,000 and payback becomes 5 years.
+Compare effects on stakeholders
+Institutional fees are a cost to the payer and revenue to the provider, not two separate net societal benefits. User time savings are estimated non-cash benefits, not venture revenue. Actual travel, labour or service gains require evidence; digital delivery alone does not prove sustainability.
+R5 Recommendation
+Select Option A for a limited pilot because it costs less and provides an assisted route. Confirm funding, access needs and support workload first. The 20% price reduction shows a material financial risk, so revise the plan if the institution will not accept the assumed fee. Track assignment time, excluded users and support hours during the pilot, then reconsider expansion.
+R3 earns credit for interpreting economic effects and uncertainty. R4 evaluates social and environmental consequences. R5 connects those findings to a feasible choice. In the full report, also include the complete schedule calculations, risk register and each member’s contribution evidence.
+
+--- TABLE ---
+When | What you do | CO | Marks
+Before the midterm | Define the scope and WBS, build a schedule, estimate costs and plan resources, risks and control. | CO1 | 10
+After the midterm | Compare implementation options and evaluate their economic effects on stakeholders, societal impacts and environmental impacts. Use business-case figures as evidence for a sustainable choice. | CO3 | 10
+Whole semester | Deliver your agreed work, coordinate with teammates and keep verifiable contribution records. | CO5 | 10
+Total |  |  | 30
+
+--- TABLE ---
+Role | Leads | Report part
+Project Manager | Scope, WBS, schedule, tracking progress, meeting minutes | E
+Technical Lead | Solution design and the implementation options | C
+Customer and Stakeholder Lead | Interviews and surveys, stakeholder needs | B
+Finance Lead | Delivery budget and financial evidence; economic effects on stakeholders | D, E, F
+Sustainability Lead | Impact evaluation; ethics, legal and IP register | F, G
+
+--- TABLE ---
+No | Question to justify | Code
+1 | Does judging the solution require in-depth CSE knowledge and reasoning from engineering fundamentals? Name the analysis needed; simply using a platform or library is insufficient. | WP1
+2 | Do requirements conflict, such as affordability, privacy, reliability or future operating costs? Explain a real trade-off. | WP2
+3 | Is there no obvious solution, requiring an original model or analysis to compare alternatives? Routine calculations alone are insufficient. | WP3
+4 | Does the problem involve novel or infrequently encountered issues? Being new to your team alone is insufficient. | WP4
+5 | Are there diverse stakeholder groups with substantially different needs that must be reconciled? | WP6
+6 | Do interacting technical, operational and financial sub-problems require a systems approach? | WP7
+
+--- TABLE ---
+Theme | Trade-off to investigate
+Health-complex appointments | Low-literacy access, privacy and running cost
+Smallholder farmer marketplace | Affordability, offline access and revenue
+Inventory and payments for small shops | Simple use, useful features and transaction fees
+E-waste collection in Dhaka | Environmental benefits and recyclers’ livelihoods
+Learning app for visual impairment | Inclusive design, device limits and development cost
+Shared commuting for garment workers | Safety, affordability and operator profit
+
+--- TABLE ---
+CO | Course outcome | PO | Program outcome (BAETE V3.0)
+CO1 | Apply project management and economic decision-making techniques to plan and control IT projects within defined scope, time, cost and resource constraints. | PO10 | Apply knowledge and understanding of engineering management principles and economic decision-making and apply these to one's own work, as a member and leader in a team and to manage projects and in multidisciplinary environments.
+CO3 | Evaluate the societal, economic and environmental impacts of IT projects and ventures to justify sustainable implementation choices. | PO6 | When solving complex engineering problems, analyze and evaluate sustainable development impacts to: society, the economy, sustainability, health and safety, legal frameworks, and the environment (WK1, WK5, and WK7).
+CO5 | Demonstrate effective individual responsibility and inclusive teamwork by fulfilling agreed roles, coordinating tasks and contributing accountably to an integrated IT project and venture plan. | PO8 | Function effectively as an individual, and as a member or leader in diverse and inclusive teams and in multi-disciplinary, face-to-face, remote and distributed settings (WK9).
+
+--- TABLE ---
+CO | PO | What is assessed in the project | WK | WP | Criteria | Marks
+CO1 | PO10 | Planning and controlling your own IT project: scope, WBS, schedule, budget, risks | — | — | R1, R2 | 10
+CO3 | PO6 | Economic effects on users, the venture and other stakeholders; societal and environmental impacts; justified sustainable choice. Business-case figures supply evidence. | WK1, WK5, WK7 | WP1, WP2, WP6 | R3, R4, R5 | 10
+CO5 | PO8 | Your own role, teamwork, contribution log and individual defence | WK9 | — | R6, R7, R8 | 10
+Total |  |  |  |  |  | 30
+
+--- TABLE ---
+Code | Meaning and evidence to provide
+WK1 | Relevant natural science and social-science awareness; explain resource use and effects on people.
+WK5 | Sustainable design and operation; compare whole-life cost, resource use and environmental consequences.
+WK7 | Engineering in society; examine public safety, responsibilities and sustainable development.
+WK9 | Ethical and inclusive conduct; demonstrate respectful teamwork and accountable contributions.
+WP1 | In-depth engineering knowledge; explain the reasoning behind feasible implementation options.
+WP2 | Conflicting requirements; evaluate the trade-offs rather than only listing them.
+WP6 | Diverse stakeholders; show whose needs differ and who benefits or bears costs.
+
+--- TABLE ---
+Milestone | When | What | Marks
+M0 Team charter | Lecture 2 | Roles and team rules; feedback only | —
+M1 Topic proposal | By Lecture 5 | One-page proposal (Section 3, Step 4); feedback only | —
+M2 Progress Review I | Lecture 9 | 10-minute presentation of your project plan (Part E draft) | 5
+M3 Progress Review II | Lecture 22 | Evidence, options, financial support and stakeholder impact evaluation (Parts B, C, D and F drafts) | 5
+M4 Final report | 48 hours before Lecture 24 Both batches | Full report, Parts A–H, up to 25 main-text pages, with appendices and supporting files | 8
+M5 Final presentation and defence | Lecture 24 or 25 | 8-minute presentation, then 3 minutes of individual questions | 7
+M6 Contribution log and peer review | Weekly log; private peer review after M2, M3 and M5 | Updated log; rate every teammate, including yourself | 5
+Total |  |  | 30
+
+--- TABLE ---
+Part | Title | What to include | Marked under
+A | Summary and recommendation | Problem, chosen solution, key evidence, and why your implementation choice is the sustainable one | R5 (CO3)
+B | Problem and stakeholders | Problem, present process, stakeholder needs and findings from 15 interviews or 50 valid survey responses; cite evidence IDs and limitations. | R3, R4 (CO3)
+C | Solution and implementation options | At least two implementation options, with architecture, technology and operational choices, feasibility and constraints. | R5 (CO3)
+D | Financial evidence and economic effects | Costs, pricing or funding, revenue, three-year cash flow, break-even or cost recovery, and sensitivity. Evaluate the economic consequences for users, the venture and other stakeholders. | R3 (CO3)
+E | Project plan | Charter, scope, acceptance criteria, WBS, critical path and PERT, resources, delivery budget, two delivery options, risks, communication and change control. | R1, R2 (CO1)
+F | Impact evaluation | For each option, compare societal, economic and environmental effects, stakeholder trade-offs and uncertainty; justify the choice and give WP evidence references. Cross-reference Part D for economic effects. | R3, R4, R5 (CO3)
+G | Ethics, legal and IP | Privacy, licences and IP, relevant Bangladeshi legal requirements, accessibility and responses to each issue. | Feedback only
+H | Team and contributions | Names, roles and contributions to each part, coordination evidence and contribution-log summary. | R6, R7 (CO5)
+App. | Evidence | Anonymised research evidence, calculations and sources, schedules, minutes, tracker export and AI-use declaration. Peer reviews are submitted privately. | —
+
+--- TABLE ---
+Milestone | When | CO1 | CO3 | CO5 | Total
+M2 Progress Review I | Lecture 9 | 4 | – | 1 | 5
+M3 Progress Review II | Lecture 22 | – | 4 | 1 | 5
+M4 Final report | 48 hours before Lecture 24 Both batches | 4 | 4 | – | 8
+M5 Final presentation and defence | Lecture 24 or 25 | 2 | 2 | 3 | 7
+M6 Contribution log and peer review | Continuous | – | – | 5 | 5
+Total |  | 10 | 10 | 10 | 30
+
+--- TABLE ---
+Criterion | CO | M2 | M3 | M4 | M5 | M6 | Total
+R1 Scope, WBS and schedule | CO1 | 2 | – | 2 | 1 | – | 5
+R2 Cost, risk and control | CO1 | 2 | – | 2 | 1 | – | 5
+R3 Economic effects on stakeholders | CO3 | – | 1 | 1 | 1 | – | 3
+R4 Societal and environmental impact | CO3 | – | 2 | 2 | – | – | 4
+R5 Sustainable implementation choice | CO3 | – | 1 | 1 | 1 | – | 3
+R6 Individual contribution | CO5 | – | – | – | – | 3 | 3
+R7 Teamwork and coordination | CO5 | 1 | 1 | – | – | 2 | 4
+R8 Individual defence | CO5 | – | – | – | 3 | – | 3
+Total |  | 5 | 5 | 8 | 7 | 5 | 30
+
+--- TABLE ---
+Criterion | Excellent (85–100%) | Good (70–84%) | Developing (50–69%) | Beginning (0–49%)
+R1 Scope, WBS and schedule (CO1) | Complete WBS traced to the scope; correct network diagram, critical path and PERT estimates; realistic, justified schedule | WBS and schedule mostly complete; minor errors in critical path or estimates | Partial WBS; logic errors or unsupported durations | WBS or schedule missing or unrelated to the scope
+R2 Cost, risk and control (CO1) | Budget built from the WBS; two delivery options compared; risks prioritised with specific responses; clear change control | Sound budget and comparison; risks with generic responses | Budget not linked to the WBS; risks listed only | No credible budget, comparison or risk plan
+R3 Economic effects on stakeholders (CO3) | Compares who gains and who bears costs under each option; judges affordability, user costs or savings, venture finances and effects on other stakeholders. Uses credible evidence and tests assumptions. | Compares the main economic effects with reasonable evidence; identifies who benefits or pays, but uncertainty or distribution is only partly examined. | Mainly presents financial figures or lists economic effects; weak stakeholder comparison or unsupported assumptions. | Economic effects are missing, misleading or unsupported; no usable stakeholder judgement.
+R4 Societal and environmental impact (CO3) | Effects on society and the environment evaluated with evidence, including uncertain or long-term effects; stakeholder trade-offs explicit | Both areas evaluated; main trade-offs identified | Impacts listed rather than evaluated | Impacts missing or superficial
+R5 Sustainable implementation choice (CO3) | Two or more options compared on impact, cost and technical feasibility; chosen option convincingly justified and carried into the plan | Options compared; choice justified | One option only, or choice not linked to the evaluation | No justified choice
+R6 Individual contribution (CO5) | Role delivered on time; complete, verifiable work record; peer feedback supports the evidence. | Role delivered with minor lapses; log mostly complete | Role partly delivered; gaps in the log | Role not delivered; no verifiable log
+R7 Teamwork and coordination (CO5) | Coordinates tasks, includes everyone, helps resolve conflict | Cooperates reliably and respects team rules | Participates inconsistently | Disengaged or disruptive
+R8 Individual defence (CO5) | Explains and defends the integrated plan accurately, including a part led by someone else. | Explains own part well, other parts adequately | Explains own part only, with gaps | Cannot explain the submitted work
+
+--- TABLE ---
+Factor | Evidence supporting the decision
+1.00 | Agreed responsibilities substantially fulfilled; outputs and participation are verifiable.
+0.90 | A limited but meaningful shortfall: some agreed work left to others despite follow-up.
+0.75 | A substantial shortfall: repeated missed responsibilities and significant reassignment of work.
+0.50 | Minimal verified contribution: most agreed responsibilities remain unfulfilled.
+
+--- TABLE ---
+Rule | What it means
+Genuine evidence | Submit authentic, anonymised interview or survey records. Fabricated participants, quotations or data are academic misconduct.
+AI use | Follow the university and course AI rules. Declare tools, purposes, affected sections and your verification in an appendix. AI output cannot replace genuine stakeholder evidence. You remain responsible for the submission.
+Deadlines | The department’s published late-work policy applies. Check the announced dates and channel; do not assume an extension.
+Respect and access | Seek consent, protect personal information and treat participants and teammates respectfully. Ensure all team members can access the working files.
+
+--- TABLE ---
+File | Required contents
+Report PDF and editable DOCX | Parts A–H; title page with course, topic, team ID, names, student IDs and roles; page numbers; references and labelled appendices.
+Final slides as PDF or PPTX | The 8-minute presentation of the problem, plan, options, stakeholder impacts, recommendation and contributions.
+Calculations workbook | Budget, assumptions, three-year cash flow, break-even or cost recovery, sensitivity and schedule calculations. Keep formulas visible; identify input sources.
+Evidence folder or appendix | Anonymised interview notes or survey data, questionnaire, source records, relevant minutes and a final tracker export. Include the AI-use declaration, including “None” if no AI was used.
+
+--- TABLE ---
+Option A | Option B
+A responsive web portal with an assisted reporting desk. Reuses existing phones and computers. | A native mobile app with dedicated tablets for maintenance staff. Adds device procurement and support.
+
+--- TABLE ---
+WBS and activity | Predecessor | a / m / b | te | Float
+1.1 A Requirements and acceptance criteria | None | 1 / 2 / 3 | 2 | 0
+1.2 B Architecture and permissions | A | 2 / 3 / 4 | 3 | 0
+1.3 C Portal and status service | B | 3 / 4 / 5 | 4 | 0
+1.4 D Training and operating procedure | B | 1 / 2 / 3 | 2 | 2
+1.5 E Integration tests and pilot setup | C and D | 1 / 2 / 3 | 2 | 0
+
+--- TABLE ---
+Item | Year 0 | Year 1 | Year 2 | Year 3
+Service receipts | 0 | 60,000 | 60,000 | 60,000
+Setup payment | 60,000 | 0 | 0 | 0
+Operating payments | 0 | 36,000 | 36,000 | 36,000
+Net cash flow | −60,000 | 24,000 | 24,000 | 24,000
+Cumulative cash flow | −60,000 | −36,000 | −12,000 | 12,000
+
+--- TABLE ---
+Dimension | Option A | Option B
+R3 Venture and payer | Provider cost over 3 years: 60,000 + 3×36,000 = 168,000. Institution pays 180,000 in service fees; provider cumulative surplus is 12,000. | With setup 100,000 and annual operating cost 60,000, provider cost is 280,000. At the same fee, cumulative deficit is 100,000.
+R3 Users and staff | Assume 100 reports/month save 5 minutes each: 8.3 user hours/month. Users pay no fee; staff need training and time to assist users. | Assume 6 minutes saved per report: 10 user hours/month. Device/data access may impose costs on some users; staff must manage new tablets.
+R4 Societal effects | Assisted reporting offers access to people without suitable devices. Restrict complaint visibility to protect privacy. | App-only reporting may exclude some users. An assisted route would require extra cost and planning.
+R4 Environmental effects | Reuses devices but still uses hosting energy and storage. Measure usage before claiming a net environmental benefit. | Adds tablets and eventual e-waste as well as hosting. Specify maintenance and disposal arrangements.

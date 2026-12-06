@@ -1,0 +1,43 @@
+=== PAGE 1 ===
+Dear students, 
+This week, each team will complete M2 — Project Progress Review I (5 marks). Use your 
+approved topic proposal to prepare the first draft of Part E — Project Plan. Each team will 
+have 08 minutes to present. I will share the presentation schedule separately. 
+What to prepare 
+1. Scope and acceptance criteria. State your project objective, main deliverables, and 
+what is outside the scope. Explain how you would check that each main deliverable 
+meets its requirements. 
+2. Work breakdown structure (WBS). Break the implementation into manageable 
+work packages and identify the role responsible for each. 
+3. Schedule and resources. Show the activities, dependencies, duration estimates, and 
+network diagram. Include your PERT calculations and identify the critical path. State 
+the people and resources needed and any major constraints. 
+4. Preliminary budget and delivery options. Estimate costs using your WBS. 
+Compare two ways to deliver the project, such as a phased rollout and a single launch, 
+in terms of cost, time, and resources. Explain your preferred option and state the 
+assumptions behind your estimates. 
+5. Risks and project control. Identify and prioritise the main risks. Assign an owner 
+and a response to each. Briefly explain how the team will track progress, 
+communicate updates, and approve changes to the scope. 
+6. Team contributions. Bring your team charter and an updated contribution log or task 
+tracker showing what each member has done. All members should attend and be 
+ready to explain their own work. Complete the peer review after M2. 
+Prepare one slide deck per team and keep your Part E draft and supporting calculations 
+available for discussion. Your schedule should show how the proposed IT solution would be 
+implemented. Use the contribution log to track your team’s coursework separately. The full 
+stakeholder study, venture financial analysis, and sustainability evaluation are due at M3. 
+Marking 
+• 
+Scope, WBS and schedule — 2 marks 
+• 
+Cost, risk and control — 2 marks 
+• 
+Teamwork and coordination — 1 mark 
+Date: 11 November, Wednesday 2026 
+Dr. Shamim H Ripon 
+Professor,  
+Department of Computer Science and Engineering 
+East West University 
+ 
+
+

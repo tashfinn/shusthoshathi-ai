@@ -1,0 +1,10 @@
+{
+  "description": "A bilingual family healthcare platform for managing medicines, doctor appointments, emergency contacts, and getting general health guidance in one place.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

@@ -1,0 +1,13 @@
+# Upload only what the website needs; never upload secrets or course documents
+/*
+!/api
+!/client
+!/server
+!/package.json
+!/package-lock.json
+!/vercel.json
+**/node_modules
+**/.env
+**/.env.*
+!**/.env.example
+client/dist

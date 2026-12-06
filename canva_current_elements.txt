@@ -1,0 +1,391 @@
+
+============================== PAGE 1 ==============================
+ID: PB9sV8H7xFyTbfV2-LBtJgK0kpD8hZyhy
+Pos: top=324.9912782867099, left=170.75629206173778, w=867.1059528157689, h=117.38812
+Text: ShusthoShathi AI
+
+ID: PB9sV8H7xFyTbfV2-LB1DqrY4Rk4BSf4T
+Pos: top=481.4246122697437, left=170.75629206173778, w=721.2858791000838, h=37.63248
+Text: A Smart Family Healthcare Assistance Platform
+
+ID: PB9sV8H7xFyTbfV2-LBqJlTClvcKpjFKf
+Pos: top=558.1023062527775, left=170.75629206173778, w=241.52381953097446, h=29.970579999999998
+Text: Presented by
+
+ID: PB9sV8H7xFyTbfV2-LBnCVy5QHS4nXLC4
+Pos: top=608.0728862527774, left=218.809130388955, w=751.7451432185413, h=100.51517321642484
+Text: Team 4 | Section 01
+Course: CSE495 – IT Project Management and Entrepreneurship
+
+
+ID: PB9sV8H7xFyTbfV2-LBmzHrXdQm4btFQG
+Pos: top=728.5880594692022, left=170.75629206173778, w=215.392566236696, h=29.970579999999998
+Text: Team Members:
+
+ID: PB9sV8H7xFyTbfV2-LBNQVrcgNjhQ4x5L
+Pos: top=778.5586394692023, left=218.8091303889551, w=655.6394665641072, h=206.0597717130227
+Text: Miftahul Islam Tashfin                   2022-3-60-034
+Nipu Basher                                       2022-3-60-265
+Abu Bokor Siddik                             2022-3-60-044
+Redwan Ahmed                                2022-3-60-155
+Sadia Islam Dia                                2022-3-60-062
+
+
+
+============================== PAGE 2 ==============================
+ID: PBPnP3rrwN3X7yH0-LBfC35W1K6brS8l9
+Pos: top=86.73837508045453, left=256.62839682488436, w=131.95142648541218, h=52.179460249231646
+Text: Giggling Platypus Co.
+
+ID: PBPnP3rrwN3X7yH0-LB19Jj79QXqGSsl0
+Pos: top=260.17396801594685, left=1080.3977009215741, w=582.8113348521559, h=89.66134123357058
+Text: Digital healthcare is transforming modern medical services
+
+ID: PBPnP3rrwN3X7yH0-LBK1bkmrdMRlhKXV
+Pos: top=284.34547402172876, left=1008.4559021218773, w=71.94179879969693, h=41.318329222006795
+Text: 01
+
+ID: PBPnP3rrwN3X7yH0-LBsvXRxXY04mTTjw
+Pos: top=411.7774749004408, left=168.32772946225447, w=697.6510616608667, h=110.96864108029747
+Text: Introduction
+
+ID: PBPnP3rrwN3X7yH0-LByNlBnPNDm6TZ4T
+Pos: top=495.16932938321423, left=1080.3977009215741, w=519.3913248334852, h=89.66134123357058
+Text: Technology improves access, speed, and efficiency
+
+ID: PBPnP3rrwN3X7yH0-LB9NRqmTqkRnsL4b
+Pos: top=519.3408353889961, left=1008.4559021218773, w=71.94179879969693, h=41.318329222006795
+Text: 02
+
+ID: PBPnP3rrwN3X7yH0-LBlKyDN79k8Nw7cp
+Pos: top=581.2877004656134, left=168.32772946225464, w=586.984681413486, h=298.43246
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+
+ID: PBPnP3rrwN3X7yH0-LBh5ZmwnyBNgRBFf
+Pos: top=730.1646907504817, left=1080.3977009215741, w=582.8113348521559, h=89.66134123357058
+Text: AI plays an important role in healthcare innovation
+
+ID: PBPnP3rrwN3X7yH0-LB9v4dS0hhzjXFqy
+Pos: top=754.3361967562633, left=1008.4559021218773, w=71.94179879969693, h=41.318329222006795
+Text: 03
+
+
+============================== PAGE 3 ==============================
+ID: PBTvsYFVjBRK4THM-LBRPlPp7vHK0wmpf
+Pos: top=86.73837508045453, left=256.62839682488436, w=131.95142648541218, h=52.179460249231646
+Text: Giggling Platypus Co.
+
+ID: PBTvsYFVjBRK4THM-LBxywbjhGkfbTGxS
+Pos: top=304.68585671464564, left=1063.3476809384476, w=761.071071679538, h=110.96864108029747
+Text: What is Digital
+
+ID: PBTvsYFVjBRK4THM-LBDRyzjX7vpQ9bpg
+Pos: top=391.4026329590532, left=323.3332701718288, w=438.25067265371956, h=89.66134123357058
+Text: The use of technology in healthcare services
+
+ID: PBTvsYFVjBRK4THM-LBQtr5hpCZ6p6BDT
+Pos: top=401.00126428796335, left=1063.3476809384476, w=761.071071679538, h=110.96864108029747
+Text: Healthcare?
+
+ID: PBTvsYFVjBRK4THM-LBl8GT2d9vYVqDDg
+Pos: top=568.8068804299523, left=323.3332701718289, w=566.9559871033757, h=89.66134123357058
+Text: Includes mobile apps, online consultations & digital records
+
+ID: PBTvsYFVjBRK4THM-LB9Fcw0FrkzM4TBt
+Pos: top=570.5114898531359, left=1063.3476809384479, w=586.984681413486, h=298.43246
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+
+ID: PBTvsYFVjBRK4THM-LBXSSWY183RZqQCK
+Pos: top=746.2111279008515, left=323.33327017182876, w=501.67068267239057, h=89.66134123357058
+Text: Helps connect patients and healthcare providers easily
+
+
+============================== PAGE 4 ==============================
+ID: PBwX6dFfR31DcSCB-LBPXgvCNPT4KbpDB
+Pos: top=86.73837508045453, left=256.62839682488436, w=131.95142648541218, h=52.179460249231646
+Text: Giggling Platypus Co.
+
+ID: PBwX6dFfR31DcSCB-LBfzB4pLcWxdBHh9
+Pos: top=150.6050752689303, left=521.6403373785015, w=876.7193252429971, h=110.4322
+Text: Role of Artificial
+
+ID: PBwX6dFfR31DcSCB-LBkFdf83XW2jblb9
+Pos: top=242.1392070599955, left=521.6403373785015, w=876.7193252429971, h=110.4322
+Text: Intelligence
+
+ID: PBwX6dFfR31DcSCB-LB8xnlykrbkb2jLS
+Pos: top=636.4973389699567, left=233.66066327442974, w=241.4319762553514, h=84
+Text: Medical Data Analysis
+
+ID: PBwX6dFfR31DcSCB-LBQxMDVp12NqYdM6
+Pos: top=636.4973389699567, left=638.157759448573, w=241.43197625535146, h=84
+Text: Early Disease Detection
+
+ID: PBwX6dFfR31DcSCB-LBYLLtKkpH3CZ0CZ
+Pos: top=636.4973389699567, left=1005.3489673764391, w=316.0437527479053, h=84
+Text: Clinical Decision Support
+
+ID: PBwX6dFfR31DcSCB-LBLC31zR1QNJjS78
+Pos: top=636.4973389699567, left=1447.1519517968595, w=241.43197625535146, h=84
+Text: Workflow Automation
+
+ID: PBwX6dFfR31DcSCB-LBkxYKYSGhtLr3M1
+Pos: top=754.1188096783077, left=210.16527519741666, w=288.42275240937767, h=169.76576
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+
+ID: PBwX6dFfR31DcSCB-LBmdNjXTXpKC4PBv
+Pos: top=754.1188096783077, left=614.6623713715599, w=288.4227524093777, h=169.76576
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+
+ID: PBwX6dFfR31DcSCB-LBbb7MhXhSM7rg80
+Pos: top=754.1188096783077, left=1019.1594675457031, w=288.4227524093776, h=169.76576
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+
+ID: PBwX6dFfR31DcSCB-LB5PgQRsZ68dT3vK
+Pos: top=754.1188096783077, left=1423.6565637198464, w=288.4227524093776, h=169.76576
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+
+
+============================== PAGE 5 ==============================
+ID: PBwKrBFYtn5vf3PT-LBlKbVQ1KjLXpN7p
+Pos: top=86.73837508045453, left=256.62839682488436, w=131.95142648541218, h=52.179460249231646
+Text: Giggling Platypus Co.
+
+ID: PBwKrBFYtn5vf3PT-LBFBJ31p5HF7RFtX
+Pos: top=245.94519289060602, left=168.32772946225458, w=761.071071679538, h=110.96864108029747
+Text: Telemedicine
+
+ID: PBwKrBFYtn5vf3PT-LB2lJCc0dLtlv3wh
+Pos: top=342.2606004639237, left=168.32772946225458, w=761.071071679538, h=110.96864108029747
+Text: & Remote Care
+
+ID: PBwKrBFYtn5vf3PT-LB3rBFFbZ2MvJLWn
+Pos: top=569.171506005782, left=253.62839682488436, w=534.7133869214206, h=41.318329222006795
+Text: Online Medical Consultation
+
+ID: PBwKrBFYtn5vf3PT-LBJ6DGbqLkKqzMHm
+Pos: top=569.171506005782, left=1075.9018662208373, w=534.7133869214206, h=41.318329222006795
+Text: Improved Accessibility
+
+ID: PBwKrBFYtn5vf3PT-LB7Gdlml48d81zqK
+Pos: top=635.6436718042294, left=168.3277294622547, w=761.0710716795378, h=82.76576
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.
+
+ID: PBwKrBFYtn5vf3PT-LBf0XHn9wTMrwTzJ
+Pos: top=635.6436718042294, left=990.6011988582077, w=761.0710716795378, h=82.76576
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.
+
+ID: PBwKrBFYtn5vf3PT-LBB7dcBqVh5wthSQ
+Pos: top=796.4951848071203, left=253.62839682488436, w=534.7133869214206, h=41.318329222006795
+Text: Remote Patient Monitoring
+
+ID: PBwKrBFYtn5vf3PT-LB50cjQZjdJ3gfym
+Pos: top=796.4951848071203, left=1075.9018662208373, w=534.7133869214206, h=41.318329222006795
+Text: Time and Cost Efficiency
+
+ID: PBwKrBFYtn5vf3PT-LBCbb5w5bmD94z8h
+Pos: top=862.9673506055676, left=168.3277294622547, w=761.0710716795378, h=82.76576
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.
+
+ID: PBwKrBFYtn5vf3PT-LBHFLQ17zwgfSFSd
+Pos: top=862.9673506055676, left=990.6011988582077, w=761.0710716795378, h=82.76576
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.
+
+
+============================== PAGE 6 ==============================
+ID: PBsWjZj5WvwkF3sG-LBCB5Q3J7SHKrTkW
+Pos: top=86.73837508045453, left=256.62839682488436, w=131.95142648541218, h=52.179460249231646
+Text: Giggling Platypus Co.
+
+ID: PBsWjZj5WvwkF3sG-LB9ZrTjzpHWKNf5X
+Pos: top=255.1009264886281, left=881.7115509909313, w=351.4843465818685, h=84
+Text: Faster & More Accurate Diagnosis
+
+ID: PBsWjZj5WvwkF3sG-LBVP9Ss9PzDjvCJ7
+Pos: top=255.1009264886281, left=1314.4598546477464, w=273.8469720421908, h=84
+Text: Better Access to Healthcare
+
+ID: PBsWjZj5WvwkF3sG-LB5fmqsVTcCKLzFx
+Pos: top=305.25110120441286, left=168.32772946225458, w=600.6557522205463, h=110.96864108029747
+Text: Benefits
+
+ID: PBsWjZj5WvwkF3sG-LBhsYmg8bXYDtGmC
+Pos: top=372.72239719697905, left=881.7115509909313, w=351.4843465818685, h=140.76576
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+
+ID: PBsWjZj5WvwkF3sG-LBznsZ27GlSG26By
+Pos: top=372.72239719697905, left=1314.4598546477464, w=351.4843465818685, h=140.76576
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+
+ID: PBsWjZj5WvwkF3sG-LBlsMTc0ZsblBfrv
+Pos: top=400.38111623241963, left=168.32772946225458, w=600.6557522205463, h=110.96864108029747
+Text: of Digital
+
+ID: PBsWjZj5WvwkF3sG-LBsgTkNKQKcZNz9R
+Pos: top=496.6965238057373, left=168.32772946225458, w=600.6557522205463, h=110.96864108029747
+Text: Healthcare
+
+ID: PBsWjZj5WvwkF3sG-LBZB0Mp7ZpJX3fry
+Pos: top=592.2519786625589, left=881.7115509909313, w=351.4843465818685, h=84
+Text: Improved Patient Experience
+
+ID: PBsWjZj5WvwkF3sG-LBBqR94gXpVkKHrr
+Pos: top=592.2519786625589, left=1314.4598546477464, w=351.4843465818685, h=84
+Text: Time and Cost Efficiency
+
+ID: PBsWjZj5WvwkF3sG-LBrlmr2Hkklk261g
+Pos: top=666.2067493709098, left=168.32772946225498, w=447.70161041080996, h=184.43246
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+
+ID: PBsWjZj5WvwkF3sG-LB8phhWgbGHbQv4T
+Pos: top=709.8734493709098, left=881.7115509909313, w=351.4843465818685, h=140.76576
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+
+ID: PBsWjZj5WvwkF3sG-LB4VgDvLlcDnRTC3
+Pos: top=709.8734493709098, left=1314.4598546477464, w=351.4843465818685, h=140.76576
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+
+
+============================== PAGE 7 ==============================
+ID: PByTjqRWHq9yrh2f-LBjL6ZYTxkGzl7Fx
+Pos: top=86.73837508045453, left=256.62839682488436, w=131.95142648541218, h=52.179460249231646
+Text: Giggling Platypus Co.
+
+ID: PByTjqRWHq9yrh2f-LBnS711hdbt9ws7M
+Pos: top=150.48773085037163, left=1115.8869536993186, w=635.7853168384269, h=110.96864108029747
+Text: Challenges
+
+ID: PByTjqRWHq9yrh2f-LBgKy06vmCF8l2HY
+Pos: top=246.80313842368943, left=1115.8869536993186, w=635.7853168384269, h=110.96864108029747
+Text: and Risks
+
+ID: PByTjqRWHq9yrh2f-LBvMddL92j7hpY7Q
+Pos: top=254.12975517717928, left=229.813741776859, w=675.7704043169082, h=41.318329222006795
+Text: Data privacy & security concerns
+
+ID: PByTjqRWHq9yrh2f-LBF3g0YbH5NZSGT2
+Pos: top=312.83489927933084, left=168.3277294622547, w=791.6722705377455, h=53.76576
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+
+ID: PByTjqRWHq9yrh2f-LBRyg5W2sWnLDr9h
+Pos: top=448.0175229844868, left=229.813741776859, w=675.7704043169082, h=41.318329222006795
+Text: Dependence on digital systems
+
+ID: PByTjqRWHq9yrh2f-LBy476dS8skPWsMm
+Pos: top=506.72266708663835, left=168.3277294622547, w=791.6722705377455, h=53.76576
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+
+ID: PByTjqRWHq9yrh2f-LBJBl5pYVs7xlVQz
+Pos: top=641.9052907917943, left=229.813741776859, w=675.7704043169082, h=41.318329222006795
+Text: Limited access in certain areas
+
+ID: PByTjqRWHq9yrh2f-LBgfzmRJVtjNq3KQ
+Pos: top=700.6104348939458, left=168.3277294622547, w=791.6722705377455, h=53.76576
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+
+ID: PByTjqRWHq9yrh2f-LB43XM5gRwqTLd9f
+Pos: top=835.7930585991018, left=229.813741776859, w=675.7704043169082, h=41.318329222006795
+Text: Need for proper regulations
+
+ID: PByTjqRWHq9yrh2f-LBXW3zjQN32vkXFZ
+Pos: top=894.4982027012533, left=168.3277294622547, w=791.6722705377455, h=53.76576
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+
+
+============================== PAGE 8 ==============================
+ID: PBcvKDbDR7C6rYk8-LBXnD8bwvLTq1zvg
+Pos: top=86.73837508045453, left=256.62839682488436, w=131.95142648541218, h=52.179460249231646
+Text: Giggling Platypus Co.
+
+ID: PBcvKDbDR7C6rYk8-LBK0WmHkCvxxbmVr
+Pos: top=228.96859559848548, left=1125.981710129091, w=195.28103540299662, h=101
+Text: 01
+
+ID: PBcvKDbDR7C6rYk8-LB87scXsvH15ZL19
+Pos: top=228.96859559848548, left=1487.0150719338617, w=195.28103540299662, h=101
+Text: 02
+
+ID: PBcvKDbDR7C6rYk8-LBGFg1vpZkzNHcb2
+Pos: top=305.2511012044129, left=168.32772946225464, w=747.0576584953674, h=110.96864108029747
+Text: Future
+
+ID: PBcvKDbDR7C6rYk8-LBchPbBmKvWYPqj7
+Pos: top=351.4685955984855, left=1102.9062397029136, w=241.4319762553514, h=126
+Text: AI-Powered Healthcare Systems
+
+ID: PBcvKDbDR7C6rYk8-LBqbj7P1Ln4kjg21
+Pos: top=351.4685955984855, left=1463.9396015076843, w=241.4319762553514, h=126
+Text: Personalized Healthcare Solutions
+
+ID: PBcvKDbDR7C6rYk8-LB0T2b76XmJMHxny
+Pos: top=400.38111623241963, left=168.32772946225464, w=809.1675581271102, h=110.96864108029747
+Text: Trends in Digital
+
+ID: PBcvKDbDR7C6rYk8-LBns1nMryWx7FXkX
+Pos: top=496.6965238057373, left=168.32772946225458, w=600.6557522205463, h=110.96864108029747
+Text: Healthcare
+
+ID: PBcvKDbDR7C6rYk8-LB1vSBZHtJ5h0Vrl
+Pos: top=595.6740278905161, left=1125.981710129091, w=195.28103540299662, h=101
+Text: 03
+
+ID: PBcvKDbDR7C6rYk8-LBdx6FsyzJsFM48l
+Pos: top=595.6740278905161, left=1487.0150719338617, w=195.28103540299662, h=101
+Text: 04
+
+ID: PBcvKDbDR7C6rYk8-LBLCv5H1jS7mfnyk
+Pos: top=666.2067493709098, left=168.32772946225504, w=747.057658495367, h=222.43246
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+
+ID: PBcvKDbDR7C6rYk8-LBxYmYJtNhZV3rNm
+Pos: top=718.5274780612569, left=1102.9062397029136, w=241.4319762553514, h=126
+Text: Wearable Health Technology
+
+ID: PBcvKDbDR7C6rYk8-LBjXxDZvkWm1cjD7
+Pos: top=718.5274780612569, left=1463.9396015076843, w=241.4319762553514, h=126
+Text: Remote Healthcare Services
+
+
+============================== PAGE 9 ==============================
+ID: PBPB7ypDhX7v3qdg-LBbh7dD0Yd4k1gZp
+Pos: top=86.73837508045453, left=256.62839682488436, w=131.95142648541218, h=52.179460249231646
+Text: Giggling Platypus Co.
+
+ID: PBPB7ypDhX7v3qdg-LBHVWk05pf29BMMb
+Pos: top=272.32334276775754, left=990.6011988582075, w=761.071071679538, h=110.96864108029747
+Text: Conclusion
+
+ID: PBPB7ypDhX7v3qdg-LBvsnJGNBpGJBs5t
+Pos: top=441.8335683329301, left=990.6011988582079, w=761.0710716795379, h=222.43246
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+
+ID: PBPB7ypDhX7v3qdg-LBhGCkv7znCcCrCh
+Pos: top=699.2441972322424, left=990.6011988582079, w=761.0710716795379, h=108.43246
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+
+
+============================== PAGE 10 ==============================
+ID: PBKWSSlfHncWgfbb-LBrhJTb1x0D3ghX3
+Pos: top=86.73837508045453, left=256.62839682488436, w=131.95142648541218, h=52.179460249231646
+Text: Giggling Platypus Co.
+
+ID: PBKWSSlfHncWgfbb-LBHJRSwsKR31F7Q6
+Pos: top=412.59862013986134, left=168.32772946225396, w=693.63357247058, h=137.9222
+Text: Thank You
+
+ID: PBKWSSlfHncWgfbb-LBsZM0hSLgQK4dtw
+Pos: top=590.9445513609417, left=168.32772946225396, w=895.4328052724959, h=146.43246
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+ID: PBKWSSlfHncWgfbb-LBrx2ByGsXsxMRnB
+Pos: top=924.0654976610306, left=168.3277294622542, w=351.2658591979261, h=27.31502
+Text: 123-456-7890
+
+ID: PBKWSSlfHncWgfbb-LBpVQZXZJZL6DMM2
+Pos: top=924.0654976610306, left=538.3477493644115, w=351.2658591979261, h=27.31502
+Text: www.reallygreatsite.com
+
+ID: PBKWSSlfHncWgfbb-LBGrz9Zs531FnXdS
+Pos: top=924.0654976610306, left=908.613608562338, w=379.4993512391306, h=27.31502
+Text: 123 Anywhere St., Any City
+

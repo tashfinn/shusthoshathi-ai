@@ -1,0 +1,71 @@
+=== PAGE 1 ===
+1
+CSE495 — IT Project Management and Entrepreneurship
+M1 Project Proposal
+PROJECT TITLE:
+ShusthoShathi AI: A Smart Family Healthcare Assistance Platform
+Course & Section:
+CSE495 — Section 01
+Team ID:
+Team 4
+Submission Date:
+12 October 2026
+PROJECT AT A GLANCE (KEY CONCEPT & CORE HIGHLIGHTS)
+Core Concept: A mobile-friendly bilingual (Bangla & English) family healthcare assistance platform and
+medicine adherence organizer.
+Target Audience: Adult individuals and family caregivers in Bangladesh managing multi-generational
+healthcare tasks.
+Key Features: (1) AI health informational assistant, (2) smart medicine schedules, (3) doctor appointment
+hub, (4) family-care dashboard, and (5) emergency contacts.
+Safety Boundary: Strictly general informational guidance; not medical diagnosis, personalized
+prescriptions, or clinical replacement.
+Project Methodology: Stakeholder survey (N ≥ 50 valid responses) + technical/economic feasibility
+evaluation + web prototype.
+Team Members and Roles
+Miftahul Islam Tashfin (2022-3-60-034) — Project Manager
+Nipu Basher (2022-3-6-265) — Technical Lead
+Abu Bokor Siddik (2022-3-60-044) — Customer and Stakeholder Lead
+Redwan Ahmed (2022-3-60-155) — Finance Lead
+Sadia Islam Dia (2022-3-60-062) — Sustainability Lead
+1. Problem and Intended Users
+People managing their own or family members' healthcare may need to organise medicine schedules, medical
+appointments, healthcare information and emergency contacts using separate tools or paper records. Whether
+these difficulties represent a significant problem for intended users in Bangladesh remains to be established
+through stakeholder research. The intended users are adults who manage personal or family healthcare and need
+a simple, accessible way to organise healthcare-related tasks.
+2. Proposed IT Solution
+ShusthoShathi AI is a proposed mobile-friendly healthcare assistance platform that integrates an AI-based
+general health-information assistant, medicine reminders, appointment management, family-care profiles and
+access to healthcare-service information and emergency contacts. The platform will prioritise Bangla and
+English support, usability, privacy and affordability. The AI assistant will provide general informational
+guidance, not medical diagnosis, personalised prescriptions or a replacement for professional healthcare. A
+web-based prototype may be developed to evaluate usability and technical feasibility.
+
+
+=== PAGE 2 ===
+2
+3. Research Plan and Feasibility
+The team will collect at least 50 valid survey responses from distinct, relevant participants, including students
+and adults with experience managing healthcare for themselves or family members. The survey will investigate
+current practices, unmet needs, preferred features, privacy concerns and willingness to use the proposed
+platform. The initial scope will prioritise the AI information assistant, medicine reminders, appointment
+management and family-care dashboard. Additional features will depend on research findings, technical
+feasibility and estimated cost.
+4. Complex Engineering Problem Justification
+WP1 — In-depth CSE Knowledge: Analyse system architecture, data modelling, role-based access control,
+reminder scheduling, notification reliability and AI response safeguards to evaluate feasible implementation options.
+WP2 — Conflicting Requirements: Investigate trade-offs between usability, privacy, reminder reliability,
+accessibility, AI information quality and operating costs.
+WP3 — Non-obvious Solution: Compare a basic healthcare organiser with an integrated AI-assisted family-care
+platform based on technical feasibility, usability, risks and costs.
+WP6 — Diverse Stakeholders: Examine differing needs of patients, family caregivers and healthcare-service
+providers through stakeholder research and requirements analysis.
+WP7 — Systems Approach: Evaluate dependencies among user profiles, family permissions, healthcare records,
+reminders, AI responses, service information and operational support.
+5. Intended Outcomes
+The project aims to produce research-supported requirements, implementation-option comparisons, a project
+schedule and budget, a preliminary financial and sustainability assessment, and optionally a user-evaluated web
+prototype. The final feature set and recommended implementation will be determined by stakeholder evidence,
+safety considerations, technical feasibility and economic analysis.
+
+

@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Scale the whole interface with the screen so text never looks tiny on desktops.
+     Every Tailwind size is in rem, so changing the root size scales text, spacing and icons together. */
+  html {
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+  }
+  @media (min-width: 1024px) { html { font-size: 17px; } }
+  @media (min-width: 1440px) { html { font-size: 18px; } }
+  @media (min-width: 1800px) { html { font-size: 19px; } }
+  @media (min-width: 2400px) { html { font-size: 21px; } }
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+    line-height: 1.55;
+  }
+}
+
+/* Custom Healthcare Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Smooth Transitions */
+button, a, input, select, textarea {
+  transition: all 0.15s ease-in-out;
+}
+
