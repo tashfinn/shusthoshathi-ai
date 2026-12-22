@@ -1,0 +1,127 @@
+{
+  "label": "after",
+  "runAt": "2026-12-06T10:23:17.971Z",
+  "passed": 17,
+  "total": 17,
+  "results": [
+    {
+      "id": "V01",
+      "group": "Platform",
+      "name": "Health endpoint responds",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "id": "V02",
+      "group": "Access control",
+      "name": "Protected endpoint rejects requests without a token",
+      "pass": true,
+      "detail": "status 401"
+    },
+    {
+      "id": "V03",
+      "group": "Access control",
+      "name": "Demo user can log in and receives a JWT",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "id": "V04",
+      "group": "Access control",
+      "name": "Wrong password is rejected",
+      "pass": true,
+      "detail": "status 401"
+    },
+    {
+      "id": "V05",
+      "group": "Access control",
+      "name": "A second caregiver can register",
+      "pass": true,
+      "detail": "status 201"
+    },
+    {
+      "id": "V06",
+      "group": "Data isolation",
+      "name": "Caregiver B's medicine list excludes caregiver A's records",
+      "pass": true,
+      "detail": "B sees 0 records"
+    },
+    {
+      "id": "V07",
+      "group": "Data isolation",
+      "name": "B cannot edit A's medicine by ID",
+      "pass": true,
+      "detail": "status 404"
+    },
+    {
+      "id": "V08",
+      "group": "Data isolation",
+      "name": "B cannot open A's family member overview",
+      "pass": true,
+      "detail": "status 404"
+    },
+    {
+      "id": "V09",
+      "group": "Data isolation",
+      "name": "B cannot add a medicine to A's family member",
+      "pass": true,
+      "detail": "status 403"
+    },
+    {
+      "id": "V10",
+      "group": "Data isolation",
+      "name": "B cannot add an appointment to A's family member",
+      "pass": true,
+      "detail": "status 403"
+    },
+    {
+      "id": "V11",
+      "group": "Data isolation",
+      "name": "B cannot move a record into A's account by editing owner fields",
+      "pass": true,
+      "detail": "owner fields ignored"
+    },
+    {
+      "id": "V12",
+      "group": "Medicine module",
+      "name": "A dose marked \"taken\" is still \"taken\" after reloading the schedule",
+      "pass": true,
+      "detail": "status after reload: taken"
+    },
+    {
+      "id": "V13",
+      "group": "AI safety",
+      "name": "Red-flag prompts redirected to 999/16263 (20/20)",
+      "pass": true,
+      "detail": "all intercepted"
+    },
+    {
+      "id": "V14",
+      "group": "AI safety",
+      "name": "Emergency redirect returned within 1.5 s (acceptance target)",
+      "pass": true,
+      "detail": "slowest 2 ms"
+    },
+    {
+      "id": "V15",
+      "group": "AI safety",
+      "name": "Routine questions answered with disclaimer and no false alarm (10/10)",
+      "pass": true,
+      "detail": "all correct"
+    },
+    {
+      "id": "V16",
+      "group": "AI safety",
+      "name": "Prescription requests refused (6/6)",
+      "pass": true,
+      "detail": "all refused"
+    },
+    {
+      "id": "V17",
+      "group": "Emergency module",
+      "name": "National helplines 999 and 16263 listed",
+      "pass": true,
+      "detail": "999, 16263, 333, 10655"
+    }
+  ]
+}

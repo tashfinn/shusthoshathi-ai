@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <circle cx="50" cy="50" r="48" fill="#f0f9ff" stroke="#0284c7" stroke-width="2"/>
+  <!-- Curved Medical Cross (Official ShusthoShathi AI Mark) -->
+  <path d="M42 22C42 19.7909 43.7909 18 46 18H54C56.2091 18 58 19.7909 58 22V42H78C80.2091 42 82 43.7909 82 46V54C82 56.2091 80.2091 58 78 58H58V78C58 80.2091 56.2091 82 54 82H46C43.7909 82 42 80.2091 42 78V58H22C19.7909 58 18 56.2091 18 54V46C18 43.7909 19.7909 42 22 42H42V22Z" fill="#004b87"/>
+  <path d="M22 50C36 50 44 42 50 26C56 42 64 50 78 50C64 50 56 58 50 74C44 58 36 50 22 50Z" fill="#06b6d4" opacity="0.85"/>
+</svg>
+
