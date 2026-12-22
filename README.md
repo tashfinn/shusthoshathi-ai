@@ -1,6 +1,6 @@
 # ShusthoShathi AI (সুস্থসাথী এআই)
 ### Smart Family Healthcare Assistance Platform for Bangladesh
-> **CSE495 Project — Final Submission (prototype source code)**  
+> **Team prototype source code**  
 > **Institution:** East West University, Department of Computer Science & Engineering  
 > **Team:** Team 4 (T04)
 
@@ -208,7 +208,7 @@ npm --prefix client run build
 
 ---
 
-## 8. Validation Suite (CSE495 Part C evidence)
+## 8. Validation Suite
 
 `server/src/validationTests.js` runs 17 checks against a running server: access control, cross-account data isolation, adherence persistence, AI red-flag interception (20 Bangla/English prompts), false-alarm check (10 routine prompts), prescription refusal (6 prompts) and helpline listing.
 

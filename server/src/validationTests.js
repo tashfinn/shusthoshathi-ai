@@ -1,4 +1,4 @@
-// ShusthoShathi AI - Prototype validation suite (CSE495 Part C validation record)
+// ShusthoShathi AI - Prototype validation suite
 // Usage: start the server (npm run dev in /server), then: node src/validationTests.js [label]
 // Writes validation-results-<label>.json next to this file and exits 1 if any test fails.
 import fs from 'fs';
